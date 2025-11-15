@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+monitor.log
+
+# Runtime
+*.pid
+monitor.pid
+
+# Screenshots (옵션: 스크린샷을 git에 포함하지 않으려면 주석 해제)
+# screenshot_*.png

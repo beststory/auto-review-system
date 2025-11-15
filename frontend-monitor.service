@@ -1,0 +1,16 @@
+[Unit]
+Description=Frontend Service Review Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=harvis
+WorkingDirectory=/home/harvis/review
+ExecStart=/usr/bin/python3 /home/harvis/review/monitor_and_review.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/home/harvis/review/monitor.log
+StandardError=append:/home/harvis/review/monitor.log
+
+[Install]
+WantedBy=multi-user.target
